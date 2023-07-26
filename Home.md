@@ -8,6 +8,8 @@ Welcome to the NonfictionCirc wiki!
 
 Data cleaning
 
-> eliminated letter codes preceding DDC number codes for better analysis - LP (Large print), KIT (Mixed-media), KOREAN (Korean language version)
+-- eliminated letter codes preceding DDC number codes for better analysis
+> LP (Large print), KIT (Mixed-media), KOREAN (Korean language version)
 
-> added letter coded categories for Biography & Memoir (BIO), Graphic Nonfiction (GRA) and English as Second Language (ESL) to reflect the library's cataloging system.
+> added letter coded categories to reflect the library's cataloging system.
+> Biography & Memoir (BIO), Graphic Nonfiction (GRA) and English as Second Language (ESL) to reflect the library's cataloging system.
